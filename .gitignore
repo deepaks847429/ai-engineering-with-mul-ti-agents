@@ -1,0 +1,8 @@
+# Secrets: API keys live here. Never commit.
+.env
+
+# Python clutter
+__pycache__/
+*.pyc
+.venv/
+venv/

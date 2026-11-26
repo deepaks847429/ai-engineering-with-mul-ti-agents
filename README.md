@@ -354,6 +354,8 @@ Two mindsets you will alternate between:
 ## Phase 3 — Track B: Deep Learning Foundations (Modules 27–33)
 
 > A separate track that starts from math. Optional for an application engineer; required if you want to *reason about* model behavior, fine-tune models, or interview for ML roles.
+>
+> 📌 **Detailed version:** [ML-DL-ROADMAP.md](ML-DL-ROADMAP.md) expands this track and classical ML into 25 modules. In the repo folders, Machine Learning is `phase-27` to `phase-40` and Deep Learning is `phase-41` to `phase-51`, so the bootcamp module numbers below (27–33) map to folders 41–49.
 
 ### Module 27 — Math & PyTorch Foundations
 
@@ -418,6 +420,8 @@ Two mindsets you will alternate between:
 ### 4.1 🆕 Classical Machine Learning (the jump the syllabus skips)
 
 The syllabus goes straight from Python to deep learning. Real-world data work (and most interviews) still lean on classical ML.
+
+> 📌 **Detailed version:** the full classical ML syllabus (14 modules, folders `phase-27` to `phase-40`) is in [ML-DL-ROADMAP.md](ML-DL-ROADMAP.md).
 
 - [ ] Supervised vs unsupervised learning; train/validation/test splits
 - [ ] scikit-learn: linear/logistic regression, decision trees, random forests, gradient boosting (XGBoost/LightGBM)
